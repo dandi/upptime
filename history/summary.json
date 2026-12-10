@@ -6,9 +6,9 @@
     "slug": "api-catch-all",
     "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "97.23%",
+    "uptimeWeek": "99.60%",
+    "uptimeMonth": "99.91%",
     "uptimeYear": "99.98%",
     "time": 484,
     "timeDay": 42187,
@@ -17,7 +17,7 @@
     "timeYear": 541,
     "dailyMinutesDown": {
       "2026-06-10": 82,
-      "2026-12-10": 2
+      "2026-12-10": 40
     }
   },
   {
@@ -25,22 +25,22 @@
     "url": "https://api.dandiarchive.org/swagger/",
     "icon": "https://icons.duckduckgo.com/ip3/api.dandiarchive.org.ico",
     "slug": "api-swagger",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "97.36%",
+    "uptimeWeek": "99.62%",
+    "uptimeMonth": "99.91%",
     "uptimeYear": "99.97%",
-    "time": 285,
-    "timeDay": 30237,
-    "timeWeek": 30237,
-    "timeMonth": 30237,
-    "timeYear": 371,
+    "time": 288,
+    "timeDay": 15835,
+    "timeWeek": 15835,
+    "timeMonth": 15835,
+    "timeYear": 375,
     "dailyMinutesDown": {
       "2026-01-08": 8,
       "2026-05-20": 56,
       "2026-06-10": 81,
-      "2026-12-10": 0
+      "2026-12-10": 38
     }
   },
   {
@@ -158,7 +158,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "69.05%",
+    "uptimeYear": "69.06%",
     "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
