@@ -14,7 +14,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 29924,
-    "timeYear": 851,
+    "timeYear": 853,
     "dailyMinutesDown": {
       "2026-06-10": 82,
       "2026-12-10": 113
@@ -35,7 +35,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 24471,
-    "timeYear": 647,
+    "timeYear": 649,
     "dailyMinutesDown": {
       "2026-01-08": 8,
       "2026-05-20": 56,
@@ -154,11 +154,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rig.mit.edu.ico",
     "slug": "e-telemetry-server",
     "status": "up",
-    "uptime": "79.57%",
+    "uptime": "79.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "72.58%",
+    "uptimeYear": "72.67%",
     "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
@@ -253,7 +253,6 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
       "2026-07-01": 1022,
       "2026-06-30": 1440,
       "2026-06-29": 1440,
@@ -284,9 +283,8 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 948,
+    "timeYear": 949,
     "dailyMinutesDown": {
-      "2025-12-24": 11,
       "2026-02-14": 14,
       "2026-02-21": 15,
       "2026-03-06": 43,
@@ -335,7 +333,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 693,
+    "timeYear": 694,
     "dailyMinutesDown": {
       "2026-03-01": 640,
       "2026-03-27": 52,
@@ -357,7 +355,7 @@
     "timeDay": 592,
     "timeWeek": 592,
     "timeMonth": 592,
-    "timeYear": 2453,
+    "timeYear": 2459,
     "dailyMinutesDown": {
       "2026-03-29": 1314,
       "2026-03-28": 175,
@@ -423,7 +421,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 194,
+    "timeYear": 193,
     "dailyMinutesDown": {}
   }
 ]
