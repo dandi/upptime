@@ -14,7 +14,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 29924,
-    "timeYear": 853,
+    "timeYear": 855,
     "dailyMinutesDown": {
       "2026-06-10": 82,
       "2026-12-10": 113
@@ -35,7 +35,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 24471,
-    "timeYear": 649,
+    "timeYear": 651,
     "dailyMinutesDown": {
       "2026-01-08": 8,
       "2026-05-20": 56,
@@ -58,7 +58,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 347,
+    "timeYear": 346,
     "dailyMinutesDown": {}
   },
   {
@@ -98,7 +98,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 104,
+    "timeYear": 105,
     "dailyMinutesDown": {
       "2026-01-18": 14,
       "2026-05-19": 35
@@ -119,7 +119,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 88,
+    "timeYear": 89,
     "dailyMinutesDown": {
       "2026-01-18": 14,
       "2026-05-19": 35
@@ -140,7 +140,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 438,
+    "timeYear": 439,
     "dailyMinutesDown": {
       "2026-01-18": 14,
       "2026-02-17": 18,
@@ -154,11 +154,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rig.mit.edu.ico",
     "slug": "e-telemetry-server",
     "status": "up",
-    "uptime": "79.58%",
+    "uptime": "79.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "72.67%",
+    "uptimeYear": "72.94%",
     "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
@@ -252,7 +252,6 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
       "2026-07-01": 1022,
       "2026-06-30": 1440,
       "2026-06-29": 1440,
@@ -283,7 +282,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 949,
+    "timeYear": 880,
     "dailyMinutesDown": {
       "2026-02-14": 14,
       "2026-02-21": 15,
@@ -333,7 +332,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 694,
+    "timeYear": 695,
     "dailyMinutesDown": {
       "2026-03-01": 640,
       "2026-03-27": 52,
@@ -347,15 +346,15 @@
     "slug": "registry-of-data-lad-dandisets-query",
     "status": "up",
     "uptime": "99.20%",
-    "uptimeDay": "99.42%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "99.92%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.29%",
     "time": 1886,
-    "timeDay": 592,
+    "timeDay": 0,
     "timeWeek": 592,
     "timeMonth": 592,
-    "timeYear": 2459,
+    "timeYear": 2464,
     "dailyMinutesDown": {
       "2026-03-29": 1314,
       "2026-03-28": 175,
@@ -421,7 +420,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 193,
+    "timeYear": 194,
     "dailyMinutesDown": {}
   }
 ]
