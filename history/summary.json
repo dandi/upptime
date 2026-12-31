@@ -14,7 +14,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 29924,
-    "timeYear": 866,
+    "timeYear": 868,
     "dailyMinutesDown": {
       "2026-06-10": 82,
       "2026-12-10": 113
@@ -35,7 +35,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 24471,
-    "timeYear": 663,
+    "timeYear": 666,
     "dailyMinutesDown": {
       "2026-01-08": 8,
       "2026-05-20": 56,
@@ -98,7 +98,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 106,
+    "timeYear": 107,
     "dailyMinutesDown": {
       "2026-01-18": 14,
       "2026-05-19": 35
@@ -140,7 +140,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 443,
+    "timeYear": 444,
     "dailyMinutesDown": {
       "2026-01-18": 14,
       "2026-02-17": 18,
@@ -154,11 +154,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rig.mit.edu.ico",
     "slug": "e-telemetry-server",
     "status": "up",
-    "uptime": "79.70%",
+    "uptime": "79.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "74.31%",
+    "uptimeYear": "74.58%",
     "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
@@ -246,7 +246,6 @@
       "2026-01-03": 1440,
       "2026-01-02": 1440,
       "2026-01-01": 1440,
-      "2025-12-31": 1440,
       "2026-07-01": 1022,
       "2026-06-30": 1440,
       "2026-06-29": 1440,
@@ -277,7 +276,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 881,
+    "timeYear": 882,
     "dailyMinutesDown": {
       "2026-02-14": 14,
       "2026-02-21": 15,
@@ -327,7 +326,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 700,
+    "timeYear": 701,
     "dailyMinutesDown": {
       "2026-03-01": 640,
       "2026-03-27": 52,
@@ -342,14 +341,14 @@
     "status": "up",
     "uptime": "99.21%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.92%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.98%",
     "uptimeYear": "99.29%",
     "time": 1886,
     "timeDay": 0,
-    "timeWeek": 592,
+    "timeWeek": 0,
     "timeMonth": 592,
-    "timeYear": 2494,
+    "timeYear": 2501,
     "dailyMinutesDown": {
       "2026-03-29": 1314,
       "2026-03-28": 175,
