@@ -14,7 +14,7 @@
     "timeDay": 15221,
     "timeWeek": 15221,
     "timeMonth": 25023,
-    "timeYear": 985,
+    "timeYear": 987,
     "dailyMinutesDown": {
       "2026-06-10": 82,
       "2026-12-10": 113,
@@ -36,7 +36,7 @@
     "timeDay": 15311,
     "timeWeek": 15311,
     "timeMonth": 21417,
-    "timeYear": 784,
+    "timeYear": 787,
     "dailyMinutesDown": {
       "2026-01-08": 8,
       "2026-05-20": 56,
@@ -78,7 +78,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 267,
+    "timeYear": 268,
     "dailyMinutesDown": {
       "2026-01-18": 15,
       "2026-03-27": 53,
@@ -156,11 +156,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/rig.mit.edu.ico",
     "slug": "e-telemetry-server",
     "status": "up",
-    "uptime": "79.73%",
+    "uptime": "79.74%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "74.79%",
+    "uptimeYear": "74.86%",
     "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
@@ -247,7 +247,6 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
       "2026-07-01": 1022,
       "2026-06-30": 1440,
       "2026-06-29": 1440,
@@ -278,7 +277,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 882,
+    "timeYear": 883,
     "dailyMinutesDown": {
       "2026-02-14": 14,
       "2026-02-21": 15,
@@ -308,7 +307,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 210,
+    "timeYear": 211,
     "dailyMinutesDown": {
       "2026-02-19": 15
     }
@@ -328,7 +327,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 701,
+    "timeYear": 702,
     "dailyMinutesDown": {
       "2026-03-01": 640,
       "2026-03-27": 52,
@@ -350,7 +349,7 @@
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 592,
-    "timeYear": 2501,
+    "timeYear": 2507,
     "dailyMinutesDown": {
       "2026-03-29": 1314,
       "2026-03-28": 175,
