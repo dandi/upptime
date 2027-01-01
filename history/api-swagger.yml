@@ -1,7 +1,7 @@
 url: https://api.dandiarchive.org/swagger/
-status: down
-code: 503
-responseTime: 30023
-lastUpdated: 2027-01-01T23:44:24.941Z
+status: up
+code: 200
+responseTime: 445
+lastUpdated: 2027-01-01T23:50:32.233Z
 startTime: 2024-03-25T14:48:54.192Z
 generator: Upptime <https://github.com/upptime/upptime>
